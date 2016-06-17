@@ -1,1 +1,1 @@
-lol
+It literally says how in each of the Scriptfodder descriptions :DDD
