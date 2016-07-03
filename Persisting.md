@@ -1,1 +1,2 @@
-please just close the ticket, i will fix later
+- Context menu
+- Command
