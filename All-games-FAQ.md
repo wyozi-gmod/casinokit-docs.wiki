@@ -1,11 +1,11 @@
-**How to save tables to the map?**
+**How to save tables to the map?**  
 - Casinokit persist option in [context menu](https://wiki.garrysmod.com/page/The_Context_Menu) of the __table__.
 - PermaProps (http://steamcommunity.com/sharedfiles/filedetails/?id=2203363129)
 
-**How to change chip value?**
+**How to change chip value?**  
 For DarkRP the serverside concommand is `casinokit_chiprate_darkrp_money2chips`. That is the amount of money that one chip costs. The default value is `0.1` (ie. one chip is worth 10 darkrp money)
 
-**How to remove/disable a currency?**
+**How to remove/disable a currency?**  
 The simplest way at the moment is removing the relevant file in `addons\casinokit\lua\casinokit\custom\currencies` folder.
 
 **The table is invisible but the chairs and the dealer aren't**  
