@@ -1,1 +1,1 @@
-It literally says how in each of the Scriptfodder descriptions :DDD
+Unzip `casinokit` and `casinokit-gamename` folders, and move them to `garrysmod/addons`. Replace existing `casinokit` if it exists.
