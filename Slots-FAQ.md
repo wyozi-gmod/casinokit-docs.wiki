@@ -1,2 +1,2 @@
-__Changing the bet amount of a machine__
+__Changing the bet amount of a machine__  
 You can change the minimum bet in entity properties (which is in [context menu](https://wiki.garrysmod.com/page/The_Context_Menu)), which conversely scales all the other bet amounts as well.
