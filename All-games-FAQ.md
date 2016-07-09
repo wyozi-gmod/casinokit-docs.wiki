@@ -8,6 +8,7 @@ For DarkRP the serverside concommand is `casinokit_chiprate_darkrp_money2chips`.
 **How to remove/disable a currency?**  
 The simplest way at the moment is removing the relevant file in `addons\casinokit\lua\casinokit\custom\currencies` folder.
 
-**The table is invisible but the chairs and the dealer aren't**  
+**The table/entity is invisible**  
 Some anti-proppush and prop ghosting addons make the table invisible. It can be solved by grabbing the table with physgun (you need to aim at position between chairs and the dealer) and wiggling it around aggressively until it appears, adding it to a blacklist for ghosting, or switching to alternative anti-proppush addons.  
-  
+
+For APAnti the easiest known workaround at this time is to fully disable ghosting with `apa_antipush 0`.
