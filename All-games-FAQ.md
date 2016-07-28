@@ -8,7 +8,7 @@ For DarkRP the serverside concommand is `casinokit_chiprate_darkrp_money2chips`.
 **How do you change the language?**  
 Run `casinokit_language en` in serverside console (replace `en` with language of your choice). The language must be installed on server.
 
-**Chip exchange fees**
+**Chip exchange fees**  
 By default when exchanging chips back to currency, there is a 1% fee applied. You can control this fee with the convar `casinokit_chiprate_darkrp_exchangefee` (for darkrp money), which is by default `0.01 = 1%`.
 
 **How to remove/disable a currency?**  
