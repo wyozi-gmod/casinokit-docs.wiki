@@ -5,6 +5,9 @@
 **How do you change chip value?**  
 For DarkRP the serverside concommand is `casinokit_chiprate_darkrp_money2chips`. That is the amount of money that one chip costs. The default value is `0.1` (ie. one chip is worth 10 darkrp money)
 
+**How do you change the language?**
+Run `casinokit_language en` in serverside console (replace `en` with language of your choice). The language must be installed on server.
+
 **Chip exchange fees**
 By default when exchanging chips back to currency, there is a 1% fee applied. You can control this fee with the convar `casinokit_chiprate_darkrp_exchangefee` (for darkrp money), which is by default `0.01 = 1%`.
 
