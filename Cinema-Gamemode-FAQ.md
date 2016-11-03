@@ -1,0 +1,2 @@
+__Seats don't work properly (get stuck in ceiling, hold em doesn't work)__  
+Make sure you're using the latest Github version of Cinema gamemode. The contents of file `cinema/gamemode/modules/seats/sv_init.lua` should match the contents of https://github.com/pixeltailgames/cinema/blob/master/cinema/gamemode/modules/seats/sv_init.lua
