@@ -15,3 +15,6 @@ The simplest way at the moment is removing the relevant file in `addons\casinoki
 Some anti-proppush and prop ghosting addons make the table invisible. It can be solved by grabbing the table with physgun (you need to aim at position between chairs and the dealer) and wiggling it around aggressively until it appears, adding it to a blacklist for ghosting, or switching to alternative anti-proppush addons.  
 
 For APAnti the easiest known workaround at this time is to fully disable ghosting with `apa_antipush 0`.
+
+**Pressing buttons does not work (nothing happens)**  
+3d2d ui does not work well if there are reflective surfaces visible on screen (which is the case in eg. cinema_theatron main area). This will be fixed, but for now avoid areas where reflective areas are visible. 
