@@ -5,7 +5,7 @@ You can change the language of all casino kit scripts by setting the following c
 __Default language for all players__ (serverside convar `casinokit_svlanguage`)  
 Sets the default language for all players. Default value is `en`. The language must be installed to work.
 
-__Language for local player__ (clientside convar `casinokit_svlanguage`)  
+__Language for local player__ (clientside convar `casinokit_language`)  
 Sets the language to be used just for your client. The language must be installed on server to work.
 
 ### Adding a new language
