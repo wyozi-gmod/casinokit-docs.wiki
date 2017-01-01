@@ -8,6 +8,9 @@ For DarkRP the serverside concommand is `casinokit_chiprate_darkrp_money2chips`.
 **Chip exchange fees**  
 By default when exchanging chips back to currency, there is a 1% fee applied. You can control this fee with the convar `casinokit_chiprate_darkrp_exchangefee` (for darkrp money), which is by default `0.01 = 1%`.
 
+**How do I reset chips for everyone?**  
+As a superadmin use the console command `casinokit_econ_resetchips`.
+
 **How to remove/disable a currency?**  
 The simplest way at the moment is removing the relevant file in `addons\casinokit\lua\casinokit\custom\currencies` folder.
 
