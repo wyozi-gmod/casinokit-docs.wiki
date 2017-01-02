@@ -22,4 +22,5 @@ For APAnti the easiest known workaround at this time is to fully disable ghostin
 **Pressing buttons does not work (nothing happens)**  
 3d2d ui does not work well if there are reflective surfaces visible on screen (which is the case in eg. cinema_theatron main area). This will be fixed, but for now avoid areas where reflective areas are visible. The problem can be worked around on your end by disabling reflections on client.  
 
-
+**Missing materials on table**  
+Most likely the automatic asset loader of casino kit failing. You can try adding the missing assets to your workshop DL collection manually.
